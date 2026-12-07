@@ -6,25 +6,25 @@ cask "drops" do
     end
   end
 
-  version "0.4.0"
+  version "0.5.0"
 
   on_macos do
     on_arm do
-      sha256 "86773ca510ca4b3fd9883fab6d74d52f1ee2abd1bdeb0f17d11888bac2b7e192"
+      sha256 "0d65dad5a06edc4c6eae9dd99db401e5d96676fd7891b4e55c55dd55decc3b1c"
       url "https://github.com/tedkulp/drops/releases/download/v#{version}/drops_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "c834192cd95ca618ac18902a36acfa818b30ade7993a5b879932b41ca072dadd"
+      sha256 "a6411fa77eebf402d186ea444a20269f2b31ac437cbeafe2832f347b2946b8e2"
       url "https://github.com/tedkulp/drops/releases/download/v#{version}/drops_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "00873814e1002e3fac667ce86f88769cca8ff699c427dc82e8115edb19ca81f8"
+      sha256 "f72d080c98c8f75b800e52b10bd15b4cef362d01c306d7793b2ae3c6d63dc453"
       url "https://github.com/tedkulp/drops/releases/download/v#{version}/drops_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "5b8c87f56e7f79b176cbbb0a936d79dbfa7be6bd7c7576f6b3519b712a9bac42"
+      sha256 "fe08b72ce308f24d061a1b7a0f6b5708bcda6aa3dd9ccc3fb483282966113594"
       url "https://github.com/tedkulp/drops/releases/download/v#{version}/drops_#{version}_linux_amd64.tar.gz"
     end
   end
